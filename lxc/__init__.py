@@ -23,6 +23,7 @@
 # USA
 #
 
+import utils.session
 import _lxc
 import os
 import subprocess
